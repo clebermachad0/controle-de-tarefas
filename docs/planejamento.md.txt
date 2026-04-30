@@ -1,0 +1,56 @@
+# Planejamento – Rotina 24 Horas (1 Semana)
+
+## Objetivo
+Organizar uma rotina diária equilibrada, incluindo estudos, descanso e atividades pessoais durante 7 dias.
+
+## Funcionalidades (atividades planejadas)
+- Estudar conteúdos do curso
+- Praticar exercícios
+- Realizar tarefas pessoais
+- Descansar adequadamente
+- Manter constância e disciplina
+
+## Prazo
+7 dias
+
+## Rotina diária (base 24h)
+06:00 - Acordar  
+06:00 - 07:00 → Higiene + café da manhã  
+07:00 - 12:00 → Estudo / Aula  
+12:00 - 13:00 → Almoço  
+13:00 - 17:00 → Estudo / Prática  
+17:00 - 18:00 → Descanso / Lazer  
+18:00 - 19:00 → Jantar  
+19:00 - 21:00 → Revisão / Atividades leves  
+21:00 - 22:00 → Tempo livre  
+22:00 - 06:00 → Sono  
+
+## Planejamento por dia
+
+### Dia 1 (Segunda)
+- Organizar materiais
+- Iniciar estudos básicos
+
+### Dia 2 (Terça)
+- Continuar conteúdos
+- Fazer exercícios práticos
+
+### Dia 3 (Quarta)
+- Revisar conteúdos
+- Corrigir erros
+
+### Dia 4 (Quinta)
+- Aprender novos tópicos
+- Praticar novamente
+
+### Dia 5 (Sexta)
+- Consolidar aprendizado
+- Fazer revisão geral
+
+### Dia 6 (Sábado)
+- Revisão leve
+- Atividades pessoais
+
+### Dia 7 (Domingo)
+- Descanso
+- Planejamento da próxima semana
